@@ -1,0 +1,11 @@
+{
+ "v": "12.7",
+ "code": 9,
+ "minApk": 158,
+ "arq": "web.bin",
+ "sha": "5b4fcfba83c80c2e2ed40b14aa6d085007f9ee92ae1068cdee791c3d98d3e0fd",
+ "notas": [
+  "Limpeza automática de demandas repetidas e trava para ajustes não rodarem duas vezes"
+ ],
+ "autor": "José Samuel Silva"
+}

@@ -1,0 +1,12 @@
+{
+ "v": "12.7",
+ "code": 158,
+ "arq": "demandas.bin",
+ "sha": "d66d43f5c06da2d8908de635e1e352400e4271720242072a5586c699ecaac0eb",
+ "tam": 33300822,
+ "tamC": 33300838,
+ "notas": [
+  "Tela de entrada mais limpa: sem espaço vazio antes do Entrar e sem emoji no acesso rápido"
+ ],
+ "autor": "José Samuel Silva"
+}
