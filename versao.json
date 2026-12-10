@@ -1,0 +1,13 @@
+{
+ "v": "13.0.2",
+ "code": 161,
+ "arq": "demandas.bin",
+ "sha": "0be362f9b604042223ba60567943395a7ce3121db07dbc6ecf10d14205775d38",
+ "tam": 33395231,
+ "tamC": 33395247,
+ "notas": [
+  "Entrada pela digital sem a barra branca: o cartão de login some na hora e o app aparece",
+  "Agência e conta da Next no campo próprio do funcionário"
+ ],
+ "autor": "José Samuel Silva"
+}
