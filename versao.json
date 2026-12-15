@@ -1,0 +1,12 @@
+{
+ "v": "13.11",
+ "code": 169,
+ "arq": "demandas.bin",
+ "sha": "803a6a684285da7c029599f9bbfb26f3676da92ed555dd63b6c44e5547567391",
+ "tam": 33443235,
+ "tamC": 33443251,
+ "notas": [
+  "Corrige tela travada ao abrir cliente"
+ ],
+ "autor": "José Samuel Silva"
+}

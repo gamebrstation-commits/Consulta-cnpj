@@ -1,0 +1,11 @@
+{
+ "v": "13.11",
+ "code": 24,
+ "minApk": 168,
+ "arq": "web.bin",
+ "sha": "33fb06af15614310a0c499c025a4f8e0337ee6f576405c1b24e86fdd335e0c5c",
+ "notas": [
+  "Corrige tela travada ao abrir cliente (aviso de contrato cobria a tela)"
+ ],
+ "autor": "José Samuel Silva"
+}
